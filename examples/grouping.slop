@@ -1,0 +1,2 @@
+— Parentheses override precedence: the addition runs before the multiplication.
+hallucinate((1 + 2) * 3)✨
