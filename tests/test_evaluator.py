@@ -192,6 +192,10 @@ hallucinate(down(400))✨"""
     assert run(source) == "400\n"
 
 
+def test_division_truncates_toward_zero():
+    assert run("hallucinate(-7 / 2)✨") == "-3\n"
+
+
 def test_numbers_are_arbitrary_precision():
     source = """slop n = 1✨
 slop i = 0✨
