@@ -3,4 +3,5 @@
 .pytest_cache/
 __pycache__/
 uv.lock
+node_modules/
 .out
