@@ -196,6 +196,10 @@ def test_division_truncates_toward_zero():
     assert run("hallucinate(-7 / 2)✨") == "-3\n"
 
 
+def test_tab_escape_produces_a_tab():
+    assert run("hallucinate(“a\\tb”)✨") == "a\tb\n"
+
+
 def test_numbers_are_arbitrary_precision():
     source = """slop n = 1✨
 slop i = 0✨
