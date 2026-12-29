@@ -1,0 +1,9 @@
+— Counts down from three, then prints “liftoff”.
+slop count = 3✨
+
+ralph count > 0 {
+    hallucinate(count)✨
+    count = count - 1✨
+}
+
+hallucinate(“liftoff”)✨
