@@ -10,6 +10,7 @@ from sloperator.lexer import tokenize
         ("x = @✨", 1, "unexpected character '@'"),
         ("hallucinate(1)✨\n# comment", 2, "unexpected character '#'"),
         ("slop y = $✨", 1, "unexpected character '$'"),
+        ("— comment\n$✨", 2, "unexpected character '$'"),
     ],
 )
 def test_unexpected_character_reports_the_character_and_line(source: str, line: int, message: str):
